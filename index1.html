@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anoos Beauty</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="annos1.png" alt="Anoos Beauty Logo">
+        </div>
+        <nav class="nav">
+            <a href="#home">الرئيسية</a>
+            <a href="#skin">بشرة</a>
+            <a href="#hair">شعر</a>
+            <a href="#body">جسم</a>
+            <a href="#personal">العناية الشخصية</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+        <div class="icons">
+            <span class="wishlist">❤️ <small id="wishCount">0</small></span>
+            <span class="cart">🛒 <small id="cartCount">0</small></span>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner" id="home">
+        <div class="banner-content">
+            <h1>جمالك يبدأ هنا</h1>
+            <p>أفضل منتجات العناية بالبشرة والشعر والجسم</p>
+            <a href="https://anoosbeauty.com" target="_blank">
+                <button>تسوق الآن</button>
+            </a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTIONS -->
+    <section class="products" id="skin">
+        <h2>العناية بالبشرة</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="images (1).jpg" alt="كيو في كريم مرطب">
+                <h3>كيو في كريم مرطب 100 جم</h3>
+                <p>79 ر.س</p>
+                <button onclick="addToCart()">أضف للسلة</button>
+                <button onclick="addToWishlist()">أضف للأمنيات</button>
+            </div>
+            <div class="product">
+                <img src="images (3).jpg" alt="لوشن فازلين 250مل">
+                <h3>لوشن فازلين لبشرة ناعمة 250 مل</h3>
+                <p>89 ر.س</p>
+                <button onclick="addToCart()">أضف للسلة</button>
+                <button onclick="addToWishlist()">أضف للأمنيات</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="hair">
+        <h2>العناية بالشعر</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="images.jpg" alt="شامبو إكليل الجبل">
+                <h3>شامبو إكليل الجبل 550 مل</h3>
+                <p>15 ر.س</p>
+                <button onclick="addToCart()">أضف للسلة</button>
+                <button onclick="addToWishlist()">أضف للأمنيات</button>
+            </div>
+            <div class="product">
+                <img src="images (4).jpg" alt="بلسم الصبار">
+                <h3>بلسم مغذّي بخلاصة الصبار</h3>
+                <p>26 ر.س</p>
+                <button onclick="addToCart()">أضف للسلة</button>
+                <button onclick="addToWishlist()">أضف للأمنيات</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="body">
+        <h2>العناية بالجسم</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="images (5).jpg" alt="بلسم القدمين ">
+                <h3>بلسم القدمين للبشرة الجافة</h3>
+                <p>25 ر.س</p>
+                <button onclick="addToCart() ">أضف للسلة</button>
+                <button onclick="addToWishlist() ">أضف للأمنيات</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products " id="personal ">
+        <h2>العناية الشخصية</h2>
+        <p>منتجات العناية اليومية (تحديث قريبًا)</p>
+    </section>
+
+    <!-- CONTACT + SOCIAL -->
+    <section class="form-section " id="contact ">
+        <h2>تواصل معنا</h2>
+        <form id="leadForm ">
+            <input type="text " placeholder="الاسم الكامل " required>
+            <input type="email " placeholder="البريد الإلكتروني " required>
+            <button type="submit ">إرسال</button>
+        </form>
+        <p id="success " class="success "></p>
+        <div class="social ">
+            <a href=" " target="_blank ">WhatsApp</a>
+            <a href="https://www.instagram.com/anoosbeauty/ " target="_blank ">Instagram</a>
+            <a href="mailto:support@anoosbeauty.com ">Email</a>
+        </div>
+    </section>
+
+    <footer class="footer ">
+        <p>© 2025 Anoos Beauty</p>
+    </footer>
+
+    <script src="script.js "></script>
+</body>
+
+</html>
